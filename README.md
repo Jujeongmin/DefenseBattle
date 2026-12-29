@@ -6,7 +6,7 @@
 Verse8(Agent8) 플랫폼에 배포했고, 설치 없이 브라우저에서 바로 돌아갑니다. 세로 화면에 맞췄고, 터치(클릭)만으로 조작합니다.
 AI와 바이브 코딩으로 만들었습니다.
 
-**▶ 플레이: https://create.verse8.io/creations/R8q8S8y**
+**▶ 플레이: https://verse8.io/R8q8S8y**
 
 <p align="center">
   <img src="docs/screenshots/thumbnail.jpg" width="420" alt="디펜스 배틀 썸네일">
